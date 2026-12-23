@@ -1,0 +1,187 @@
+[
+  {
+    "rel": "app/.next-cli-build/server/app/dashboard.html",
+    "changed": true,
+    "bytes": 28615
+  },
+  {
+    "rel": "app/.next-cli-build/server/app/dashboard/basic-chat.html",
+    "changed": true,
+    "bytes": 31136
+  },
+  {
+    "rel": "app/.next-cli-build/server/app/dashboard/cli-tools.html",
+    "changed": true,
+    "bytes": 30859
+  },
+  {
+    "rel": "app/.next-cli-build/server/app/dashboard/combos.html",
+    "changed": true,
+    "bytes": 28982
+  },
+  {
+    "rel": "app/.next-cli-build/server/app/dashboard/endpoint.html",
+    "changed": true,
+    "bytes": 29137
+  },
+  {
+    "rel": "app/.next-cli-build/server/app/dashboard/media-providers/web.html",
+    "changed": true,
+    "bytes": 52626
+  },
+  {
+    "rel": "app/.next-cli-build/server/app/dashboard/mitm.html",
+    "changed": true,
+    "bytes": 33812
+  },
+  {
+    "rel": "app/.next-cli-build/server/app/dashboard/profile.html",
+    "changed": true,
+    "bytes": 40060
+  },
+  {
+    "rel": "app/.next-cli-build/server/app/dashboard/providers.html",
+    "changed": true,
+    "bytes": 28860
+  },
+  {
+    "rel": "app/.next-cli-build/server/app/dashboard/providers/new.html",
+    "changed": true,
+    "bytes": 40672
+  },
+  {
+    "rel": "app/.next-cli-build/server/app/dashboard/proxy-pools.html",
+    "changed": true,
+    "bytes": 28920
+  },
+  {
+    "rel": "app/.next-cli-build/server/app/dashboard/pxpipe.html",
+    "changed": true,
+    "bytes": 32998
+  },
+  {
+    "rel": "app/.next-cli-build/server/app/dashboard/quota.html",
+    "changed": true,
+    "bytes": 28366
+  },
+  {
+    "rel": "app/.next-cli-build/server/app/dashboard/settings/pricing.html",
+    "changed": true,
+    "bytes": 31400
+  },
+  {
+    "rel": "app/.next-cli-build/server/app/dashboard/skills.html",
+    "changed": true,
+    "bytes": 42999
+  },
+  {
+    "rel": "app/.next-cli-build/server/app/dashboard/token-saver.html",
+    "changed": true,
+    "bytes": 33792
+  },
+  {
+    "rel": "app/.next-cli-build/server/app/dashboard/translator.html",
+    "changed": true,
+    "bytes": 38615
+  },
+  {
+    "rel": "app/.next-cli-build/server/app/dashboard/usage.html",
+    "changed": true,
+    "bytes": 41646
+  },
+  {
+    "rel": "app/.next-cli-build/server/chunks/3445.js",
+    "changed": true,
+    "bytes": 462782
+  },
+  {
+    "rel": "app/.next-cli-build/static/chunks/7648-a6c8e8dc637500a4.js",
+    "changed": true,
+    "bytes": 267753
+  },
+  {
+    "rel": "app/custom-server.js",
+    "changed": true,
+    "bytes": 11204
+  },
+  {
+    "rel": "app/.next-cli-build/server/chunks/6457.js",
+    "changed": true,
+    "bytes": 26615
+  },
+  {
+    "rel": "app/.next-cli-build/server/route-cache/APP_PAGE/16d1ab46157a868f438fa01e04bf53e805c71cddec593ea1535905c59625cd42/$/login.html",
+    "changed": true,
+    "bytes": 9251
+  },
+  {
+    "rel": "app/.next-cli-build/server/route-cache/APP_PAGE/2764e74fbf686af989306a32f1eba865b3c3bcc90468c3379188b78907150f78/$/dashboard/media-providers/web.html",
+    "changed": true,
+    "bytes": 52626
+  },
+  {
+    "rel": "app/.next-cli-build/server/route-cache/APP_PAGE/27904106288ed1957b86ce24c7b5ee7a1f085f2b1137243818e51ef6db30477b/$/dashboard/mitm.html",
+    "changed": true,
+    "bytes": 33812
+  },
+  {
+    "rel": "app/.next-cli-build/server/route-cache/APP_PAGE/33584f3c6a62943f56c883dc2b73241dfadec3f36f87476af899e5a7d4ea5bf0/$/dashboard/cli-tools.html",
+    "changed": true,
+    "bytes": 30859
+  },
+  {
+    "rel": "app/.next-cli-build/server/route-cache/APP_PAGE/3c62fa38cda1d937b08e3787e947af50a519f266835a2ea7f4da9be75c531522/$/dashboard/providers.html",
+    "changed": true,
+    "bytes": 28860
+  },
+  {
+    "rel": "app/.next-cli-build/server/route-cache/APP_PAGE/41da0ef926a63354a29f601d8e8d0a5951196c45ebcd28b7d4708fb7f56f3bf1/$/_not-found.html",
+    "changed": true,
+    "bytes": 9544
+  },
+  {
+    "rel": "app/.next-cli-build/server/route-cache/APP_PAGE/442763b1059318413c81e33ed3a319a47cbbf85b00134a3cb56a72d3c12fab1e/$/dashboard/combos.html",
+    "changed": true,
+    "bytes": 28982
+  },
+  {
+    "rel": "app/.next-cli-build/server/route-cache/APP_PAGE/467e086770e3691bd42d7a1040567be8a2aac25ce2669e981ff70d26dac11996/$/dashboard/profile.html",
+    "changed": true,
+    "bytes": 40060
+  },
+  {
+    "rel": "app/.next-cli-build/server/route-cache/APP_PAGE/4dcb215ca1c9f7d89dbacf7aa9ae1fca2df62ea68628e7fffa1b258f114445c5/$/dashboard/usage.html",
+    "changed": true,
+    "bytes": 41646
+  },
+  {
+    "rel": "app/.next-cli-build/server/route-cache/APP_PAGE/55ff6faa82a53cb87057bd395a3db75d619cf493dd5b7476468d71809e3bcc2e/$/dashboard.html",
+    "changed": true,
+    "bytes": 28615
+  },
+  {
+    "rel": "app/.next-cli-build/server/route-cache/APP_PAGE/6a93d2dde577ba3337342370e9c65a0e2987645f7474279862816c4b41f9020a/$/dashboard/endpoint.html",
+    "changed": true,
+    "bytes": 29137
+  },
+  {
+    "rel": "app/.next-cli-build/server/route-cache/APP_PAGE/a1ed185a18b1cf7c40d52b286a6ea9f41ec63393ce400fed594d016824ae3ca1/$/dashboard/skills.html",
+    "changed": true,
+    "bytes": 42999
+  },
+  {
+    "rel": "app/.next-cli-build/server/route-cache/APP_PAGE/bcd41d4b7c8a856de13c3cced2a59d12e6e39035611190153b154aab947454c9/$/dashboard/proxy-pools.html",
+    "changed": true,
+    "bytes": 28920
+  },
+  {
+    "rel": "app/.next-cli-build/server/route-cache/APP_PAGE/c0df4d0801a320364ca1abe3db6d3afd1a622ec1353716e847042e02dba27705/$/dashboard/token-saver.html",
+    "changed": true,
+    "bytes": 33792
+  },
+  {
+    "rel": "app/.next-cli-build/server/route-cache/APP_PAGE/cd94755b93222e42a65ea224181a1d4934799447c20dc39cf68e8af0bca849d8/$/dashboard/quota.html",
+    "changed": true,
+    "bytes": 28366
+  }
+]
